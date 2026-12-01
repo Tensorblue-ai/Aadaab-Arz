@@ -733,9 +733,8 @@ export default function ImmersiveExperience({ events: publishedEvents }: { event
               Where heritage lives, stories gather, and culture continues.
             </p>
             <p className="hero-description">
-              Step through a city remembered in stone, thread, rhythm and
-              grace—an invitation to meet the Lucknow that still lives between
-              generations.
+              Aadaab Arz Lucknow celebrates the heritage and culture of Lucknow
+              and Awadh through stories, craft, music and cultural gatherings.
             </p>
             <div className="hero-actions">
               <a className="primary-action" href="#heritage">
