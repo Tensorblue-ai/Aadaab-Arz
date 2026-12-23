@@ -31,7 +31,7 @@ export const getEvents = cache(async (site: 'lucknow' | 'foreign' = 'foreign'): 
   if (!response.ok) throw new Error(`Events API returned ${response.status}`);
   const items: EventDetails[] = await response.json();
   const today = new Date().toISOString().slice(0, 10);
-  return items.map((event) => ({ ...event, imageUrl: optimizedImage(event.imageUrl), isPast: Boolean(event.eventDate && event.eventDate < today) })).sort((a, b) => Number(a.isPast) - Number(b.isPast));
+  return items.map((event) => ({ ...event, imageUrl: optimizedImage(event.imageUrl), isPast: Boolean(event.eventDate && event.eventDate < today) })).sort((a, b) => b.eventDate.localeCompare(a.eventDate));
 });
 
 export const getEvent = cache(async (slug: string): Promise<EventDetails | null> => {
